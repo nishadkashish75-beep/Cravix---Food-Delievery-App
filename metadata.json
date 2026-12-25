@@ -1,0 +1,6 @@
+{
+  "name": "Zomato",
+  "description": "Location-based food delivery, restaurant discovery, live order tracking, and partner admin management.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

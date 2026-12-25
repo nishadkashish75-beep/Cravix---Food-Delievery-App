@@ -1,0 +1,8 @@
+{
+    "tailwindCSS.lint.cssConflict": "ignore",
+    "tailwindCSS.lint.invalidApply": "warning",
+    "tailwindCSS.lint.invalidConfigPath": "warning",
+    "tailwindCSS.lint.invalidScreen": "warning",
+    "tailwindCSS.lint.invalidVariant": "warning",
+    "tailwindCSS.lint.unknownAtRules": "ignore"
+}

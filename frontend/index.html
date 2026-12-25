@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cravix — All-India Food Delivery, Dining &amp; Live Order Tracking</title>
+    <meta
+      name="description"
+      content="Discover regional restaurants across all 28 states & Union Territories of India, order freshly cooked dishes with live delivery tracking, and manage partner menus in real time."
+    />
+    <meta property="og:title" content="Cravix — All-India Food Delivery, Dining & Live Order Tracking" />
+    <meta
+      property="og:description"
+      content="Discover regional restaurants across all 28 states & Union Territories of India, order freshly cooked dishes with live delivery tracking, and manage partner menus in real time."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700;800&family=JetBrains+Mono:wght@500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('cravix_theme') || localStorage.getItem('zaikadash_theme');
+          var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+          if (saved === 'dark' || (!saved && prefersDark)) {
+            document.documentElement.classList.add('dark');
+          } else {
+            document.documentElement.classList.remove('dark');
+          }
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body class="bg-[#FAFAFA] dark:bg-[#0F1115] text-[#1C1C1C] dark:text-neutral-100 antialiased selection:bg-[#E23744]/15 selection:text-[#E23744] transition-colors duration-200">
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
