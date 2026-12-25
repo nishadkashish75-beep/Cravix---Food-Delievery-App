@@ -7,10 +7,18 @@ import { defineConfig } from "vite";
 const rootDir = path.dirname(fileURLToPath(import.meta.url));
 const frontendDir = path.resolve(rootDir, "frontend");
 const distDir = path.resolve(rootDir, "dist");
+const localFirebaseConfigPath = path.resolve(rootDir, "firebase-applet-config.json");
+const localFirebaseConfig = fs.existsSync(localFirebaseConfigPath)
+  ? JSON.parse(fs.readFileSync(localFirebaseConfigPath, "utf8"))
+  : {};
 var stdin_default = defineConfig(() => {
   return {
     root: frontendDir,
+    envDir: rootDir,
     publicDir: path.resolve(frontendDir, "public"),
+    define: {
+      __FIREBASE_CONFIG__: JSON.stringify(localFirebaseConfig)
+    },
     build: {
       outDir: distDir,
       emptyOutDir: true,
